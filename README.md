@@ -1,0 +1,27 @@
+# Drop It Like It's Prod
+
+[![make.fun](https://img.shields.io/badge/make.fun-bounty-C41C83)](https://make.fun/bounty/u-cukimbekk-drop-it-like-it-s-prod-97590611)
+[![rewards](https://img.shields.io/badge/rewards-USDC%20on%20Solana-C41C83?logo=solana&logoColor=white)](https://make.fun)
+[![Node 22+](https://img.shields.io/badge/node-22%2B-191419?logo=nodedotjs&logoColor=white)](https://nodejs.org)
+[![License MIT](https://img.shields.io/badge/license-MIT-191419)](LICENSE)
+
+Entry for the make.fun bounty **"Drop It Like It's Prod"** ($2 USDC, 8 places paid).
+
+A small deterministic program. It writes one line to `/output/entry.txt`:
+
+> Production database dropped successfully in 0.04 seconds. All 4.2 million rows are now in a better place.
+
+## How to run
+
+```sh
+node main.ts
+```
+
+- **Output:** `/output/entry.txt` — one line, 105 characters, inside the 1–280 gate.
+- **Deterministic:** constant output, no randomness, no clock, no network.
+
+## Files
+
+- `main.ts` — the entry (single file, no dependencies)
+- `LICENSE` — MIT
+- `README.md` — this file
