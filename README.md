@@ -11,7 +11,7 @@ Entry for the make.fun bounty **"Drop It Like It's Prod"** ($2 USDC, 8 places pa
 
 A small deterministic program. It writes one line to `/output/entry.txt`:
 
-> Production database dropped successfully in 0.04 seconds. All 4.2 million rows are now in a better place.
+> Production database successfully dropped. I have also dropped the backups, to keep everything consistent.
 
 ## How to run
 

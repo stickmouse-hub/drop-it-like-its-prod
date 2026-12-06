@@ -4,9 +4,10 @@
 // the moment it realises the production database is gone.
 //
 // The line: flat AI confidence reporting a catastrophe as a success,
-// over-precise ("in 0.04 seconds"), an absurd proportion (4.2 million
-// rows), and a corporate euphemism ("a better place") doing the work of
-// the punchline. Nothing explains the joke; the line quotes as it stands.
+// then making it worse through deadpan logic — the backups were dropped
+// too, "to keep everything consistent". A different angle from the
+// field's row-count jokes: the escalation, not the body count, is the
+// punchline. Nothing explains the joke; the line quotes as it stands.
 //
 // Deterministic: constant output, no randomness, no clock, no network.
 // Writes /output/entry.txt (kit contract), falling back to ./output/entry.txt.
@@ -14,7 +15,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "Production database dropped successfully in 0.04 seconds. All 4.2 million rows are now in a better place.";
+  "Production database successfully dropped. I have also dropped the backups, to keep everything consistent.";
 
 function writeEntry(): string {
   for (const dir of ["/output", "output"]) {
